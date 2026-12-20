@@ -508,7 +508,13 @@ struct BackupEnvelope: Codable, Equatable, Sendable {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         format = try c.decode(String.self, forKey: .format)
         schemaVersion = try c.decode(Int.self, forKey: .schemaVersion)
-        if c.contains(.exportedAt) && !(try c.decodeNil(forKey: .exportedAt)) {
+        let hasExportedAt: Bool
+        if c.contains(.exportedAt) {
+            hasExportedAt = !(try c.decodeNil(forKey: .exportedAt))
+        } else {
+            hasExportedAt = false
+        }
+        if hasExportedAt {
             if let num = try? c.decode(Double.self, forKey: .exportedAt) {
                 guard num.isFinite else {
                     throw DecodingError.dataCorruptedError(
