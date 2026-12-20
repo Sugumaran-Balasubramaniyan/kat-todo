@@ -44,7 +44,7 @@ const R = (...p) => path.join(rendererDir, ...p);
 const dataDir = () => app.getPath('userData');
 const dataFile = () => path.join(dataDir(), 'kattodo.json');
 
-const RELEASES_URL = 'https://github.com/Sugumaran-Balasubramaniyan/kat-todo/releases/latest';
+const RELEASES_URL = 'https://github.com/margoni007/kat-todo/releases/latest';
 const BG_FILENAME_RE = /^popup-background\.(png|jpe?g|webp|gif)$/i;
 const MAX_BG_BYTES = 15 * 1024 * 1024;
 const MAX_IMPORT_BYTES = 5 * 1024 * 1024;

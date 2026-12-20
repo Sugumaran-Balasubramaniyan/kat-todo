@@ -110,7 +110,7 @@ function defaultSettings() {
     pauseInFullscreen: true,
     soundEnabled: false,
     globalHotkey: 'CommandOrControl+Shift+K',
-    updateRepo: 'Sugumaran-Balasubramaniyan/kat-todo',
+    updateRepo: 'margoni007/kat-todo',
   };
 }
 

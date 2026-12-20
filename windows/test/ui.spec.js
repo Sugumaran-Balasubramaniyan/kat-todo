@@ -99,7 +99,7 @@ function buildMockInitScript(overrides = {}) {
         globalHotkey: 'CommandOrControl+Shift+K',
         hotkeyActive: true,
         hotkeyError: '',
-        appVersion: '2.0.0',
+        appVersion: '2.0.1',
         canUndo: false,
         undoLabel: null,
         systemDark: true,

@@ -238,7 +238,7 @@ final class Store: ObservableObject {
     }
 
     var releasesURL: URL {
-        URL(string: "https://github.com/Sugumaran-Balasubramaniyan/kat-todo/releases/latest")!
+        URL(string: "https://github.com/margoni007/kat-todo/releases/latest")!
     }
 
     var canUndo: Bool { !undoStack.isEmpty }

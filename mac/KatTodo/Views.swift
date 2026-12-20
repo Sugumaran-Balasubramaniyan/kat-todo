@@ -1454,7 +1454,7 @@ struct MainView: View {
                 settingsCard("Updates & Privacy", palette: p) {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("KAT-TODO 2.0.0")
+                            Text("KAT-TODO \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "2.0.1")")
                                 .font(.system(size: 13, weight: .semibold))
                                 .foregroundColor(p.ink)
                             Text("Sandboxed with zero network access inside the app.")
@@ -1654,7 +1654,7 @@ private struct TaskRowView: View {
                         Divider()
                         Button("Priority: High") { _ = store.update(item.id, priority: .high) }
                         Button("Priority: Normal") { _ = store.update(item.id, priority: .normal) }
-                        Button("Priority: None") { _ = store.update(item.id, priority: .none) }
+                        Button("Priority: None") { _ = store.update(item.id, priority: Priority.none) }
                         Divider()
                         Button("Due: Today") { _ = store.update(item.id, due: .some(Scheduler.dueKey(Date()))) }
                         Button("Due: Tomorrow") {

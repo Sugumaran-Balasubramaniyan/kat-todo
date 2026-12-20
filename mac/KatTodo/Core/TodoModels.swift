@@ -13,7 +13,7 @@ enum KatSchema {
     static let validThemes: Set<String> = ["system", "dark", "light"]
     static let validPopBgs: Set<String> = ["auto", "dark", "light", "image"]
     static let defaultHotkey = "Command+Shift+K"
-    static let defaultUpdateRepo = "Sugumaran-Balasubramaniyan/kat-todo"
+    static let defaultUpdateRepo = "margoni007/kat-todo"
 
     static func clampText(_ raw: String) -> String {
         let trimmed = raw.trimmingCharacters(in: .whitespacesAndNewlines)

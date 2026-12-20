@@ -239,7 +239,7 @@ final class KatTodoCoreTests: XCTestCase {
     func testWindowsISO8601ExportedAtSnoozeNormalizationAndUpdateRepoPreserved() throws {
         var current = AppState(
             items: [TodoItem(id: "cur", text: "Current", order: 0)],
-            settings: AppSettings(every: 3600, coat: "ginger", updateRepo: "Sugumaran-Balasubramaniyan/kat-todo")
+            settings: AppSettings(every: 3600, coat: "ginger", updateRepo: "margoni007/kat-todo")
         )
 
         // Windows-shaped backup: ISO-8601 exportedAt with fractional seconds, ms snoozeUntil, untrusted updateRepo.
@@ -268,7 +268,7 @@ final class KatTodoCoreTests: XCTestCase {
         let replaced = try Persistence.importBackup(data: winFracJSON, into: current, mode: .replace)
         XCTAssertEqual(replaced.items.map(\.id), ["w1"])
         XCTAssertEqual(replaced.settings.snoozeUntil, 1_800_000_000, accuracy: 0.001)
-        XCTAssertEqual(replaced.settings.updateRepo, "Sugumaran-Balasubramaniyan/kat-todo")
+        XCTAssertEqual(replaced.settings.updateRepo, "margoni007/kat-todo")
 
         // Also accept ISO-8601 without fractional seconds, null, omitted, and numeric Double.
         let winPlainJSON = Data(#"{"format":"kat-todo-backup","schemaVersion":2,"exportedAt":"2026-12-20T10:15:30Z","items":[],"archive":[],"settings":{}}"#.utf8)

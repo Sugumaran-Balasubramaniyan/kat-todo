@@ -28,7 +28,7 @@ test('defaultState matches schema-v2 defaults and isolates local bgFile/bgStamp 
   assert.equal(s.settings.soundEnabled, false);
   assert.equal(s.settings.pauseInFullscreen, true);
   assert.equal(s.settings.globalHotkey, 'CommandOrControl+Shift+K');
-  assert.equal(s.settings.updateRepo, 'Sugumaran-Balasubramaniyan/kat-todo');
+  assert.equal(s.settings.updateRepo, 'margoni007/kat-todo');
   assert.deepEqual(s.settings.quietHours, { enabled: false, start: '22:00', end: '08:00' });
   assert.equal(s.runtime.lastSlot, null);
   assert.equal(s.runtime.bgFile, '');
