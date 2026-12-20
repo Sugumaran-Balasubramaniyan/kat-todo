@@ -636,6 +636,8 @@ test('card.html: prioritizes 2 open items over 6 done, hover pauses countdown, E
   };
   await page.locator('#addIn').blur();
   await page.mouse.move(1, 1);
+  // Let the post-fill extend() paint settle before sampling baseline scaleX.
+  await page.waitForTimeout(160);
   const barBefore = await page.evaluate(() => getComputedStyle(document.querySelector('#bar')).transform);
   await page.waitForTimeout(450);
   const barAfterTick = await page.evaluate(() => getComputedStyle(document.querySelector('#bar')).transform);

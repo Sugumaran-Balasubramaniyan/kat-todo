@@ -78,8 +78,9 @@ jobs:
             -project mac/KAT-TODO.xcodeproj \
             -target KatTodo \
             -configuration Release \
-            -derivedDataPath mac/DerivedData \
             CONFIGURATION_BUILD_DIR="$PWD/mac/DerivedData/Build/Products/Release" \
+            OBJROOT="$PWD/mac/DerivedData/Build/Intermediates" \
+            SYMROOT="$PWD/mac/DerivedData/Build/Products" \
             ARCHS="arm64 x86_64" \
             ONLY_ACTIVE_ARCH=NO \
             CODE_SIGNING_ALLOWED=YES \
